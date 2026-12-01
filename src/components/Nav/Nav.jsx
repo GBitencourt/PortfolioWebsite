@@ -1,5 +1,5 @@
 import React from "react";
-import "./Experience.css";
+import "./Nav.css";
 
 const Experience = () => {
   return <div>Experience</div>;
